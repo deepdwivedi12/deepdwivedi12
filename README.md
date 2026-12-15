@@ -186,8 +186,6 @@
     <img src="https://img.shields.io/badge/Explore_All_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories"/>
   </a>
 </p>
-
-
 <h2 align="center">🎯 Current Focus</h2>
 
 <table align="center">
