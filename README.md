@@ -4,11 +4,9 @@
     alt="Deep Dwivedi - Aspiring Software Developer"
   />
 </p>
-
 <h3 align="center">
   Building Projects • Solving Problems • Learning Every Day
 </h3>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/deep-dwivedi-0aa707383/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
